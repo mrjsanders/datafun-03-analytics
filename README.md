@@ -135,14 +135,14 @@ In the same VS Code terminal, run any Python source files:
 
 ```shell
 uv run python src/datafun_03_analytics/app_case.py
-uv run python src/datafun_03_analytics/app_yourname.py
+uv run python src/datafun_03_analytics/app_mrjsanders.py
 ```
 
 OR: Run them as modules (preferred):
 
 ```shell
 uv run python -m datafun_03_analytics.app_case
-uv run python -m datafun_03_analytics.app_yourname
+uv run python -m datafun_03_analytics.app_mrjsanders
 ```
 
 For more see: [Running Python Reliably](https://denisecase.github.io/pro-analytics-02/06-python/running-python/).
@@ -186,42 +186,11 @@ Additional details and troubleshooting are available in the [Pro-Analytics-02 Do
 
 ## Project Objectives
 
-### Project Task 1. Personalize Your Documentation Links
+### Project Task 1. Personalize Your Documentation Links.  *DONE*
 
-Open [mkdocs.yaml](./mkdocs.yaml).
-This file configures the associated project documentation website (powered by MkDocs)
-Use CTRL+f to find each occurrence of the source GitHub account (e.g. `denisecase`).
-Change each occurrence to point to your GitHub account instead (spacing and capitalization MUST match the URL of your GitHub account **exactly**.)
+### Project Task 2. Personalize Your Python File.  *DONE*
 
-### Project Task 2. Personalize Your Python File
-
-1. Rename `app_yourname.py` to reflect your name or alias.
-
-- Find the file the file in the VS Code Explorer window (top icon on the left).
-- Right-click / Rename.
-- Follow conventions: name Python files in lower_snake_case, words joined with underscores, and using `.py` extension.
-
-2. Edit this README.md file to change the run command to call your file instead.
-   Use CTRL+f to search for `app_yourname.py` and replace all occurrences exactly.
-3. Preview this README.md to make sure it still appears correctly.
-   - Find README.md in the VS Code Explorer window (top icon on the left)
-   - Right-click / Preview
-   - Fix any issues.
-4. Run the updated command to execute **your** Python script.
-
-### Project Task 3. Implement Your Python File
-
-1. Read the example code carefully **before** starting.
-2. Open your file. Search for "TODO" items. VS Code has icons down the left. Use either TODO Tree (tree, at the bottom) or Search (second from top).
-3. Complete each TODO carefully, one at a time.
-4. After implementing a TODO, paste your run command in the terminal and hit Enter to re-run it.
-5. When it runs without errors, delete the associated TODO command.
-6. Keep working through each TODO.
-7. When you finish, there should be **zero TODO occurrences** in your project.
-
-**Save often**: After making any useful progress, follow the steps to git add-commit-push.
-
----
+### Project Task 3. Implement Your Python File. *DONE*
 
 ## Notes
 
